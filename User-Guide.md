@@ -16,12 +16,13 @@ The menus involved in MORTI are hand menus implemented with MRTK3. A rotation of
 ## Settings
 
 ## Mission Log
+//TODO: Put how
 
 ## Navigation
-The navigation menu includes an option to open the mini-map, delete the placed pins (pins discussed above), and the 
+The navigation menu includes an option to open the mini-map, delete the placed pins (pins discussed above), and the ability to control the rover with the navigation. The mini map shows the users position relative to the placed pins and the starting position of the user. This allows for easier traversal with directionals and reference points. The deletion of pins allows the decluttering of the world space by the user within the navigation menu. 
 
 ### Rover Navigation
-
+//TODO: Input how rover navigation here
 
 # Geological Scanner
 
