@@ -9,18 +9,18 @@ The heads-up-display (HUD) displays the most important vitals about the astronau
 # Pin Placing
 
 # Menus
-The menus involved in MORTI are hand menus implemented with MRTK3. A rotation of the left wrist upwards will display the menu and allow a submenu to be selected with the pointing action in the HoloLens. This is an easy motion to make with the limited movement allowed in a spacesuit. The four submenus that are able to be selected from are navigation, biometrics, settings and mission log.
- 
-## Navigation
-The navigation menu includes an option to open the mini-map, delete the placed pins (pins discussed above), and the 
-
-### Rover Navigation
+The menus involved in MORTI are hand menus implemented with MRTK3. A rotation of the left wrist upwards will display the menu and allow a submenu to be selected with the pointing action in the HoloLens. This is an easy motion to make with the limited movement allowed in a spacesuit. The four submenus that are able to be selected from are biometrics, settings, mission log, and navigation.
 
 ## Biometrics
 
 ## Settings
 
 ## Mission Log
+
+## Navigation
+The navigation menu includes an option to open the mini-map, delete the placed pins (pins discussed above), and the 
+
+### Rover Navigation
 
 
 # Geological Scanner
