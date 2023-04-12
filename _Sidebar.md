@@ -14,8 +14,8 @@
 
 [home]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki
 [descriptions]: 
-[faq]: 
-[installation]:
+[faq]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Frequently-Asked-Questions
+[installation]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Installation
 
  
 [testing]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Testing
