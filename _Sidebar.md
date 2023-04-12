@@ -3,7 +3,7 @@
     * [Installing the application](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Installation)
     * [FAQ](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Frequently-Asked-Questions)
 
-* [Releases][releases]
+* [Releases](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/releases)
     * [Release1][release1]
     * [Release2][release2]
     * [Release3][release3]
