@@ -1,9 +1,9 @@
-*[Home][home]
+* [Home][home]
     * What the application is?
     * Installing the application
     * FAQ
 
-*[Releases][releases]
+* [Releases][releases]
     *[Release1][release1]
     *[Release2][release2]
     *[Release3][release3]
