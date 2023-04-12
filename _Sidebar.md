@@ -1,5 +1,5 @@
 * [Home](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki)
-    * What the application is?[descriptions]
+    * What is SUITS?[descriptions]
     * [Installing the application](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Installation)
     * [FAQ](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Frequently-Asked-Questions)
 
