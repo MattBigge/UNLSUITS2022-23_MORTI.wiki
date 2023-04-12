@@ -1,7 +1,7 @@
 * [Home][home]
     * What the application is?[descriptions]
-    * Installing the application[installation]
-    * FAQ[faq]
+    * [Installing the application](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Installation)
+    * [FAQ](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Frequently-Asked-Questions)
 
 * [Releases][releases]
     * [Release1][release1]
@@ -15,10 +15,6 @@
 [home]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki
 
 [descriptions]: 
-
-[faq]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Frequently-Asked-Questions
-
-[installation]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Installation
 
  
 [testing]: https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Testing
