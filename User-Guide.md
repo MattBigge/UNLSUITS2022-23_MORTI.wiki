@@ -23,13 +23,13 @@ TODO: Put what and how the mission log works here.
 ## Navigation
 The navigation menu includes an option to open the mini-map, delete the placed pins (pins discussed above), and the ability to control the rover with the navigation. The mini map shows the users position relative to the placed pins and the starting position of the user. This allows for easier traversal with directionals and reference points. The deletion of pins allows the decluttering of the world space by the user within the navigation menu. 
 
-### Pin Placing
+## Pin Placing
 TODO: Detail pin placing
 
-### Rover Navigation
+## Rover Navigation
 TODO: Input how rover navigation here
 
-# Geological Scanner
+## Geological Scanner
 TODO: Enter rock scanning stuff
 
 # TODO: Insert more functionality
