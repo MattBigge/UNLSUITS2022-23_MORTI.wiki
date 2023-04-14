@@ -1,4 +1,4 @@
-Below the user guide to use MORTI.
+Below are the system guides to use and understand MORTI.
 
 
 # HUD
