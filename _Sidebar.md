@@ -2,6 +2,7 @@
     * [What is SUITS?](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Description)
     * [Installing the application](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Installation)
     * [FAQ](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Frequently-Asked-Questions)
+    * [What is RED Teams]()
 
 * [Releases](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/releases)
     * [Release1][release1]
