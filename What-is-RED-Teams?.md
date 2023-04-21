@@ -5,6 +5,7 @@ Youtube: https://www.youtube.com/@redteams3519
 Twitter: https://twitter.com/redteamsUNL  
 Instagram: https://www.instagram.com/redmakergroup/  
 
+### Teams Descriptions
 RED Teams currently has 4 groups it supports and administrates. These include NASA MicroG NeXT, NASA SUITS, NASA Big Idea Challenge, and the Maker Group. 
 
 The NASA MicroG NeXT group is the longest running team in the club. MicroG NeXT is a NASA Student challenge for university students to design and test various tools in the Neutral Buoyancy Lab at Johnson Space Center in Houston, Texas. UNL has a had an accepted MicroG proposal for the last 10 years. Previous tested projects for the program include SARLACC v1(2020) and v2(2021), RICK and THANOS in 2022, and ZENA(2023). 
