@@ -1,9 +1,9 @@
 RED Teams (Research Engineering and Design Teams) is a club in the College of Engineering at the University of Nebraska-Lincoln. RED Teams, founded in 2020, is an engineering club devoted to teaching students skills and giving them hands-on experiences that they wouldn't receive to the same degree in their curricula. For engineering students, many don't get hands-on project experience until they get a good internship or late in their academic careers with courses such as Senior Design. RED Team's groups offer students these experiences and more!
 
 ### Social Media Links:
-Youtube: https://www.youtube.com/@redteams3519
-Twitter: https://twitter.com/redteamsUNL
-Instagram: https://www.instagram.com/redmakergroup/
+Youtube: https://www.youtube.com/@redteams3519  
+Twitter: https://twitter.com/redteamsUNL  
+Instagram: https://www.instagram.com/redmakergroup/  
 
 RED Teams currently has 4 groups it supports and administrates. These include NASA MicroG NeXT, NASA SUITS, NASA Big Idea Challenge, and the Maker Group. 
 
