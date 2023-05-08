@@ -5,9 +5,9 @@
     * [What is RED Teams?](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/What-is-RED-Teams%3F)
 
 * [Releases](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/releases)
-    * [Release1][release1]
-    * [Release2][release2]
-    * [Release3][release3]
+    * [Release 1](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/releases/tag/v1.0.0)
+    * [Release 2][release2]
+    * [Release 3][release3]
 
 * [Testing](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Testing)
 
