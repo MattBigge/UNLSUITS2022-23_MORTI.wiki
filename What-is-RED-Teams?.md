@@ -10,7 +10,7 @@ RED Teams currently has 4 groups it supports and administrates. These include NA
 
 The NASA MicroG NeXT group is the longest running team in the club. MicroG NeXT is a NASA Student challenge for university students to design and test various tools in the Neutral Buoyancy Lab at Johnson Space Center in Houston, Texas. UNL has a had an accepted MicroG proposal for the last 10 years. Previous tested projects for the program include SARLACC v1(2020) and v2(2021), RICK and THANOS in 2022, and ZENA(2023). 
 
-NASA SUITS is the newest team in thr club, being founded in Fall 2022 after R.I.C.K. was cross-platform tested with SUITS submissions from 2022 in August 2022. SUITS is a NASA design challenge for teams of university students to develop AR solutions to assist astronauts with EVA missions on the ISS and on the lunar surface, with a focus on the current ARTEMIS mission preparations.
+NASA SUITS is the newest team in the club, being founded in Fall 2022 after R.I.C.K. was cross-platform tested with SUITS submissions from 2022 in August 2022. SUITS is a NASA design challenge for teams of university students to develop AR solutions to assist astronauts with EVA missions on the ISS and on the lunar surface, with a focus on the current ARTEMIS mission preparations.
 
 NASA BIG IDEA Challenge is []
 
