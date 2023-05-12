@@ -1,3 +1,5 @@
+![](https://drive.google.com/file/d/1GZ0cy8udX-wSAaRSUU1SXHpX9mrZycLx/view?usp=share_link)
+
 RED Teams (Research Engineering and Design Teams) is a club in the College of Engineering at the University of Nebraska-Lincoln. RED Teams, founded in 2020, is an engineering club devoted to teaching students skills and giving them hands-on experiences that they wouldn't receive to the same degree in their curricula. For engineering students, many don't get hands-on project experience until they get a good internship or late in their academic careers with courses such as Senior Design. RED Team's groups offer students these experiences and more!
 
 ### Social Media Links:
