@@ -5,7 +5,7 @@
 
 * [Releases](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/releases)
     * [Release 1](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/releases/tag/v1.0.0)
-    * [Release 2][release2]
+    * [Release 1.2 (Final)](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/releases/tag/v.1.2.0)
 
 * [Testing](https://github.com/MattBigge/UNLSUITS2022-23_MORTI/wiki/Testing)
 
